@@ -1,4 +1,4 @@
-<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,082 followers, 191,645 stars, 20,127 forks<!-- github_stats ends --> across code projects.
+<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,085 followers, 191,690 stars, 20,128 forks<!-- github_stats ends --> across code projects.
 
 My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
 
@@ -17,7 +17,7 @@ My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://ya
 **Recent Posts**
 
 <!-- blog starts -->
-• [The Mac Apps I Use Every Day in 2026](https://tw93.fun/en/2026-11-23/mac-apps.html) - 2026-11-23<br>• [My 10 Best Practices for Life](https://tw93.fun/en/2026-11-03/senior.html) - 2026-11-03<br>• [How I Made Mole a S... in the Fast AI Era](https://tw93.fun/en/2026-10-26/mole-product.html) - 2026-10-26<br>• [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) - 2026-11-30<br>• [291. Late Autumn in Liangzhu](https://weekly.tw93.fun/en/posts/291/) - 2026-11-23<br>• [290. Meeting Li Zhi](https://weekly.tw93.fun/en/posts/290/) - 2026-11-16
+• [36 Good Things I Bought in 2026](https://tw93.fun/en/2026-12-04/goods.html) - 2026-12-04<br>• [The Mac Apps I Use Every Day in 2026](https://tw93.fun/en/2026-11-23/mac-apps.html) - 2026-11-23<br>• [My 10 Best Practices for Life](https://tw93.fun/en/2026-11-03/senior.html) - 2026-11-03<br>• [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) - 2026-11-30<br>• [291. Late Autumn in Liangzhu](https://weekly.tw93.fun/en/posts/291/) - 2026-11-23<br>• [290. Meeting Li Zhi](https://weekly.tw93.fun/en/posts/290/) - 2026-11-16
 <!-- blog ends -->
 </td>
 </tr>
