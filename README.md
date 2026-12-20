@@ -1,4 +1,4 @@
-<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,197 followers, 193,710 stars, 20,273 forks<!-- github_stats ends --> across code projects.
+<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,200 followers, 193,739 stars, 20,274 forks<!-- github_stats ends --> across code projects.
 
 My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Clam](https://clam.day) runs your coding agents on Mac and phone, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
 
@@ -9,7 +9,7 @@ My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://ya
 **Latest Releases**
 
 <!-- recent_releases starts -->
-• [Pake V3.23.0](https://github.com/tw93/Pake/releases/tag/V3.23.0) - 2026-12-20<br>• [Lazo v0.2.0](https://github.com/tw93/Lazo/releases/tag/v0.2.0) - 2026-12-13<br>• [Kaku V0.33.0 Encore](https://github.com/tw93/Kaku/releases/tag/V0.33.0) - 2026-12-12<br>• [Mole V1.77.0 Precise](https://github.com/tw93/Mole/releases/tag/V1.77.0) - 2026-12-12<br>• [Waza V3.44.0 Plain](https://github.com/tw93/Waza/releases/tag/v3.44.0) - 2026-12-11<br>• [MiaoYan V4.14.0 Zinogre](https://github.com/tw93/MiaoYan/releases/tag/V4.14.0) - 2026-12-07
+• [Pake V3.23.0 Trim](https://github.com/tw93/Pake/releases/tag/V3.23.0) - 2026-12-20<br>• [Lazo v0.2.0](https://github.com/tw93/Lazo/releases/tag/v0.2.0) - 2026-12-13<br>• [Kaku V0.33.0 Encore](https://github.com/tw93/Kaku/releases/tag/V0.33.0) - 2026-12-12<br>• [Mole V1.77.0 Precise](https://github.com/tw93/Mole/releases/tag/V1.77.0) - 2026-12-12<br>• [Waza V3.44.0 Plain](https://github.com/tw93/Waza/releases/tag/v3.44.0) - 2026-12-11<br>• [MiaoYan V4.14.0 Zinogre](https://github.com/tw93/MiaoYan/releases/tag/V4.14.0) - 2026-12-07
 <!-- recent_releases ends -->
 </td>
 <td width="600px" valign="top">
