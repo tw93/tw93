@@ -1,4 +1,4 @@
-<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,223 followers, 194,341 stars, 20,304 forks<!-- github_stats ends --> across code projects.
+<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,228 followers, 194,374 stars, 20,302 forks<!-- github_stats ends --> across code projects.
 
 My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Clam](https://clam.day) runs your coding agents on Mac and phone, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
 
